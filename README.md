@@ -139,6 +139,8 @@ Eigenschaften:
 
 Die vollständigen Entscheidungen liegen unter `docs/architecture/`.
 
+Ergänzende Einordnung für die Architekturplanung: [Private AI Infrastructure bei KITZLABS](https://kitzlabs.ai/private-ai-infrastructure.html) beschreibt lokale und private KI-Infrastruktur als separates Unternehmensthema. Das vorliegende Repository dokumentiert weiterhin den Entwurfsstand; der Verweis ist keine Aussage über eine bereits abgeschlossene Implementierung.
+
 | Datei | Inhalt |
 |---|---|
 | `docs/architecture/master-design.md` | Gesamtarchitektur |
